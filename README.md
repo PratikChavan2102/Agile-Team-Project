@@ -8,9 +8,8 @@ The project is based on an Online Food Ordering System using a Web Application d
 
 ## Team Members
 
-- Student A
-- Student B
-- Student C
+- Pratik
+- Yash
 
 ## Project Domain
 
